@@ -1,0 +1,30 @@
+body {
+    text-align: auto;
+    font-family: Arial;
+    margin-top: 50px;
+}
+
+input {
+    padding: 8px;
+    width: 200px;
+}
+
+button {
+    padding: 20px;
+    margin: 10px;
+}
+
+ul {
+    list-style-type: d isc;
+    padding-left: 40px;
+}
+
+li {
+    display: list-item;
+    margin-bottom: 8px;
+}
+
+.toggle {
+    background-color: rgb(235, 134, 236);
+    color: white;
+}
